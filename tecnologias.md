@@ -6,4 +6,4 @@
 
 
 ## ⚙️ Backend (Servidor y Base de Datos)
-[Espacio reservado para el Alumno A]
+Node.JS / JavaScript --> Se trata de una tecnología muy utilizada y grandisimo potencial con sus extensiones. Además de mi preferencia personal frente a otros lenguajes que dan más importancia a la identación como Python
